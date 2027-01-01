@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museum of Old Tech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- CSS-only theme switch: must stay before .page -->
+  <input type="checkbox" id="lights">
+
+  <div class="page">
+    <header>
+      <nav>
+        <a href="#lights">Home</a>
+        <a href="#exhibits">Exhibits</a>
+        <a href="#feedback">Visitor book</a>
+        <label for="lights">Lights on / off</label>
+      </nav>
+      <h1>Museum of Old Tech</h1>
+      <p>Things your parents used before your phone replaced them.</p>
+
+      <div class="cassette" role="img" aria-label="Cassette tape with spinning reels">
+        <div class="sticker">Side A: Hits of 1995</div>
+        <div class="window">
+          <div class="reel"></div>
+          <div class="reel"></div>
+        </div>
+      </div>
+      <p><a class="enter" href="#exhibits">Enter the museum</a></p>
+    </header>
+
+    <main>
+      <section>
+        <h2>About the museum</h2>
+        <p>This virtual museum shows everyday technology from the past and how people used it.</p>
+      </section>
+
+      <section>
+        <h2>Plan your visit</h2>
+        <p>Open all day, every day. Entry is free.</p>
+      </section>
+      <section id="exhibits">
+        <h2>Exhibits</h2>
+        <p>Hover or tap a card to turn it over.</p>
+        <div class="grid">
+          <div class="card" tabindex="0"><div class="inner">
+            <div class="front"><img src="floppy.svg" alt="Floppy disk"><h3>Floppy disk</h3></div>
+            <div class="back">Introduced in the early 1970s. The popular 3.5 inch disk held 1.44 MB.</div>
+          </div></div>
+          <div class="card" tabindex="0"><div class="inner">
+            <div class="front"><img src="cassette.svg" alt="Cassette"><h3>Cassette</h3></div>
+            <div class="back">Launched by Philips in 1963. People rewound tapes using a pencil.</div>
+          </div></div>
+          <div class="card" tabindex="0"><div class="inner">
+            <div class="front"><img src="pager.svg" alt="Pager"><h3>Pager</h3></div>
+            <div class="back">Popular in the 1990s. It received short messages or phone numbers.</div>
+          </div></div>
+          <div class="card" tabindex="0"><div class="inner">
+            <div class="front"><img src="monitor.svg" alt="CRT monitor"><h3>CRT monitor</h3></div>
+            <div class="back">A heavy screen that drew pictures using an electron beam.</div>
+          </div></div>
+        </div>
+      </section>
+
+      <section id="feedback">
+        <h2>Visitor book</h2>
+        <form action="#">
+          <label for="name">Your name</label>
+          <input type="text" id="name" required>
+
+          <label for="fav">Favourite exhibit</label>
+          <select id="fav">
+            <option>Floppy disk</option>
+            <option>Cassette</option>
+            <option>Pager</option>
+            <option>CRT monitor</option>
+          </select>
+
+          <label for="msg">Your memory or comment</label>
+          <textarea id="msg" rows="4" required></textarea>
+
+          <button type="submit">Sign the book</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>Made with HTML and CSS</footer>
+  </div>
+</body>
+</html>
